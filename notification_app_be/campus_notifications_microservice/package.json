@@ -1,0 +1,25 @@
+{
+  "name": "campus_notifications_microservice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Priority Inbox microservice for campus notifications",
+  "main": "dist/campus_notifications_microservice/src/server.js",
+  "scripts": {
+    "dev": "tsc && node dist/campus_notifications_microservice/src/server.js",
+    "build": "tsc",
+    "start": "node dist/campus_notifications_microservice/src/server.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.18.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.30",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
